@@ -32,10 +32,10 @@ Para ejecutar la aplicación:
 
 ## ⚖️ Licencias y Notas Legales
 
-* **Código de la App:** Este código se comparte con propósitos educativos. (Puedes elegir aquí tu licencia, por ejemplo, MIT).
+* **Código de la App:** Este código se comparte con propósitos educativos.
 * **Fuentes de Noticias (RSS):** Todo el contenido de las noticias, marcas registradas y artículos originales pertenecen a sus respectivos autores y medios (Xataka, Apple, BBC, RT, etc.). Esta app simplemente actúa como un lector RSS estándar y no clona ni almacena comercialmente su contenido.
 * **Modelo Gemma:** El uso del modelo Gemma de Google está sujeto a los [Términos de Uso de Gemma](https://ai.google.dev/gemma/terms). Esta aplicación no distribuye el modelo.
 
 ## 👨‍💻 Autor
 
-Desarrollado por [Tu Nombre / Usuario] usando las capacidades locales más avanzadas de los procesadores de Apple.
+Desarrollado por Sebastian Ramirez/Skartone usando las capacidades locales más avanzadas de los procesadores de Apple.
